@@ -1,0 +1,495 @@
+year,incident,month,cause,cause_group,district,lat,lon,deaths
+2021,2021-1,Jan,Fall from height,Fall from height,Gazipur,23.9914,90.3945,2
+2021,2021-12,Jan,Fall from height,Fall from height,Chattogram,22.3148832,91.8302527,1
+2021,2021-13,Jan,Fall from height,Fall from height,Chattogram,22.3951524,91.8824544,1
+2021,2021-18,Jan,Fall from height,Fall from height,Joypurhat,25.102406,89.0269453,1
+2021,2021-19,Jan,Structural or earth collapse,Structural or earth collapse,Brahmanbaria,24.0417,91.2167,1
+2021,2021-24,Jan,Structural or earth collapse,Structural or earth collapse,Munshiganj,23.5365696,90.286075,2
+2021,2021-25,Jan,Structural or earth collapse,Structural or earth collapse,Habiganj,24.1907628,91.4420847,2
+2021,2021-27,Jan,Fall from height,Fall from height,Dhaka,23.7530507,90.4312257,1
+2021,2021-28,Jan,Fall from height,Fall from height,Dhaka,23.7333,90.3694,1
+2021,2021-30,Feb,Electrocution,Electrocution,Patuakhali,21.9848767,90.2315018,1
+2021,2021-33,Feb,Struck or crushed by object,Struck or crushed by object,Dhaka,23.7356479,90.4304237,1
+2021,2021-43,Feb,Fall from height,Fall from height,Barguna,22.1331256,90.2305517,1
+2021,2021-48,Feb,Electrocution,Electrocution,Tangail,24.1465977,90.0190985,1
+2021,2021-55,Feb,Fall from height,Fall from height,Dhaka,23.7479295,90.4050934,1
+2021,2021-59,Feb,Fall from height,Fall from height,Gazipur,23.8861015,90.4071432,1
+2021,2021-61,Feb,Structural or earth collapse,Structural or earth collapse,Thakurgaon,25.8606826,88.3579301,1
+2021,2021-65,Feb,Electrocution,Electrocution,Dhaka,23.7492397,90.4514161,1
+2021,2021-66,Feb,Fall from height,Fall from height,Dhaka,23.6993309,90.4938977,1
+2021,2021-73,Mar,Fall from height,Fall from height,Gazipur,24.011169,90.3783666,1
+2021,2021-74,Mar,Fall from height,Fall from height,Patuakhali,22.4611639,90.3415205,1
+2021,2021-75,Mar,Electrocution,Electrocution,Chattogram,22.3659729,91.8287858,1
+2021,2021-78,Mar,Electrocution,Electrocution,Chattogram,22.3,91.9,1
+2021,2021-84,Mar,Toxic gas or suffocation,Toxic gas or suffocation,Bhola,22.364444,90.883056,3
+2021,2021-85,Mar,Electrocution,Electrocution,Sunamganj,24.9970758,91.2337018,1
+2021,2021-87,Mar,Fall from height,Fall from height,Gazipur,23.94731484,90.38284284,1
+2021,2021-88,Mar,Struck or crushed by object,Struck or crushed by object,Gazipur,23.9121703,90.3963027,3
+2021,2021-89,Mar,Fall from height,Fall from height,Dhaka,23.7182214,90.367774,1
+2021,2021-94,Mar,Fall from height,Fall from height,Chattogram,22.3536,91.8388,1
+2021,2021-95,Mar,Electrocution,Electrocution,Dhaka,23.75699,90.36174,1
+2021,2021-100,Apr,Electrocution,Electrocution,Gazipur,23.889974,90.4073472,1
+2021,2021-101,Apr,Electrocution,Electrocution,Sherpur,24.9833,90.1833,1
+2021,2021-102,Apr,Structural or earth collapse,Structural or earth collapse,Sherpur,25.1517,89.9317,1
+2021,2021-108,Apr,Struck or crushed by object,Struck or crushed by object,Rangamati,22.3833,92.2417,1
+2021,2021-115,Apr,Structural or earth collapse,Structural or earth collapse,Chattogram,22.3244537,91.8117232,1
+2021,2021-116,Apr,Electrocution,Electrocution,Chattogram,22.3891102,91.7587204,1
+2021,2021-117,Apr,Explosion,Other causes,Madaripur,23.2100451,90.0485282,1
+2021,2021-120,Apr,Electrocution,Electrocution,Narail,23.1809,89.6477,1
+2021,2021-121,Apr,Fall from height,Fall from height,Khulna,22.9353223,89.6675144,1
+2021,2021-123,Apr,Structural or earth collapse,Structural or earth collapse,Narayanganj,23.7044304,90.5104255,1
+2021,2021-125,Apr,Fall from height,Fall from height,Gazipur,23.9223118,90.382969,1
+2021,2021-126,Apr,Toxic gas or suffocation,Toxic gas or suffocation,Kurigram,25.8054,89.6362,1
+2021,2021-128,May,Structural or earth collapse,Structural or earth collapse,Gazipur,23.9845353,90.3219053,1
+2021,2021-129,May,Fall from height,Fall from height,Khulna,22.8247809,89.5379687,1
+2021,2021-130,May,Fall from height,Fall from height,Chattogram,22.3629943,91.7611838,1
+2021,2021-131,May,Toxic gas or suffocation,Toxic gas or suffocation,Kushtia,23.9087567,89.1219623,2
+2021,2021-147,May,Electrocution,Electrocution,Shariatpur,23.1411451,90.4427219,1
+2021,2021-150,May,Electrocution,Electrocution,Patuakhali,21.9848767,90.2315018,1
+2021,2021-151,May,Electrocution,Electrocution,Dhaka,23.6882723,90.4431618,1
+2021,2021-162,May,Fall from height,Fall from height,Dhaka,23.8797704,90.2680999,1
+2021,2021-169,Jun,Toxic gas or suffocation,Toxic gas or suffocation,Bhola,22.74,90.63,2
+2021,2021-170,Jun,Electrocution,Electrocution,Dhaka,23.7777571,90.4057408,1
+2021,2021-181,Jun,Electrocution,Electrocution,Sylhet,24.88191109,91.83908649,1
+2021,2021-183,Jun,Toxic gas or suffocation,Toxic gas or suffocation,Dhaka,23.6337954,90.1366284,2
+2021,2021-194,Jun,Fall from height,Fall from height,Dhaka,23.6882723,90.4431618,1
+2021,2021-196,Jun,Fall from height,Fall from height,Dhaka,23.77934,90.33994,1
+2021,2021-206,Jun,Electrocution,Electrocution,Narayanganj,23.60377385,90.50245012,2
+2021,2021-209,Jun,Structural or earth collapse,Structural or earth collapse,Dhaka,24.02,90.252,1
+2021,2021-210,Jun,Electrocution,Electrocution,Dhaka,23.836468,90.3695392,1
+2021,2021-214,Jun,Fall from height,Fall from height,Cumilla,23.419413,91.13646,1
+2021,2021-219,Jun,Fall from height,Fall from height,Dhaka,23.7335,90.4335,1
+2021,2021-221,Jul,Fall from height,Fall from height,Jashore,23.03083,89.3984305,1
+2021,2021-222,Jul,Fall from height,Fall from height,Dhaka,23.7615,90.4315,1
+2021,2021-223,Jul,Toxic gas or suffocation,Toxic gas or suffocation,Gaibandha,25.1363054,89.3871999,1
+2021,2021-226,Jul,Toxic gas or suffocation,Toxic gas or suffocation,Jhalokathi,22.40467292,90.13339881,1
+2021,2021-227,Jul,Fall from height,Fall from height,Narayanganj,23.6241465,90.493894,1
+2021,2021-228,Jul,Structural or earth collapse,Structural or earth collapse,Madaripur,23.07428,90.2280672,1
+2021,2021-229,Jul,Struck or crushed by object,Struck or crushed by object,Narail,23.209,89.713,1
+2021,2021-230,Jul,Structural or earth collapse,Structural or earth collapse,Nilphamari,26.1521149,88.8575011,1
+2021,2021-231,Jul,Toxic gas or suffocation,Toxic gas or suffocation,Brahmanbaria,23.7473663,91.1257167,2
+2021,2021-234,Jul,Toxic gas or suffocation,Toxic gas or suffocation,Chapainawabganj,24.604265,88.253903,1
+2021,2021-235,Jul,Fall from height,Fall from height,Dhaka,23.7344694,90.4136962,1
+2021,2021-236,Jul,Structural or earth collapse,Structural or earth collapse,Narayanganj,23.65816,90.5258,2
+2021,2021-237,Jul,Fall from height,Fall from height,Pabna,24.123724,89.0643215,1
+2021,2021-248,Aug,Fall from height,Fall from height,Chattogram,22.309,91.8555,1
+2021,2021-250,Aug,Fall from height,Fall from height,Rajshahi,24.3686987,88.5794367,1
+2021,2021-252,Aug,Road crash,Road crash,Shariatpur,23.2557458,90.3936272,1
+2021,2021-262,Aug,Electrocution,Electrocution,Dhaka,23.7827692,90.4296049,1
+2021,2021-264,Aug,Electrocution,Electrocution,Pabna,23.9373592,89.4173363,1
+2021,2021-265,Aug,Electrocution,Electrocution,Dhaka,23.7641281,90.4466991,1
+2021,2021-267,Aug,Electrocution,Electrocution,Dhaka,23.759815,90.3913172,1
+2021,2021-269,Aug,Toxic gas or suffocation,Toxic gas or suffocation,Dhaka,23.7704769,90.2749163,2
+2021,2021-274,Aug,Electrocution,Electrocution,Khulna,22.593841,89.3126166,1
+2021,2021-277,Aug,Fall from height,Fall from height,Chattogram,22.3460905,91.8618814,1
+2021,2021-280,Aug,Electrocution,Electrocution,Noakhali,23.0509273,91.1113216,1
+2021,2021-282,Aug,Electrocution,Electrocution,Dhaka,23.7129648,90.3883735,1
+2021,2021-286,Sep,Electrocution,Electrocution,Narayanganj,23.6422928,90.4816582,1
+2021,2021-290,Sep,Toxic gas or suffocation,Toxic gas or suffocation,Kushtia,23.7767,89.1189,2
+2021,2021-291,Sep,Fall from height,Fall from height,Dhaka,23.78667,90.42417,1
+2021,2021-292,Sep,Toxic gas or suffocation,Toxic gas or suffocation,Narsingdi,24.1408576,90.7031015,2
+2021,2021-295,Sep,Fall from height,Fall from height,Dhaka,23.722862,90.4083212,1
+2021,2021-301,Sep,Struck or crushed by object,Struck or crushed by object,Jashore,23.2667,89.025,1
+2021,2021-302,Sep,Electrocution,Electrocution,Chattogram,22.5250447,91.9196949,1
+2021,2021-303,Sep,Fall from height,Fall from height,Netrakona,24.8641,90.7466,1
+2021,2021-308,Sep,Fall from height,Fall from height,Dhaka,23.8687765,90.3880143,1
+2021,2021-309,Sep,Fall from height,Fall from height,Dhaka,23.7641281,90.4466991,1
+2021,2021-316,Sep,Electrocution,Electrocution,Dhaka,23.7723767,90.4225336,1
+2021,2021-322,Sep,Fall from height,Fall from height,Gazipur,23.889974,90.4073472,1
+2021,2021-323,Sep,Electrocution,Electrocution,Munshiganj,23.50706,90.3136781,1
+2021,2021-324,Sep,Electrocution,Electrocution,Dhaka,23.9101983,90.3172039,1
+2021,2021-327,Oct,Road crash,Road crash,Mymensingh,25.1232385,90.3392491,2
+2021,2021-328,Oct,Fall from height,Fall from height,Brahmanbaria,23.9608,91.1115,1
+2021,2021-329,Oct,Fall from height,Fall from height,Chattogram,22.3259839,91.8080678,1
+2021,2021-335,Oct,Fall from height,Fall from height,Dhaka,23.7621334,90.4250699,1
+2021,2021-336,Oct,Fall from height,Fall from height,Gazipur,23.9087907,90.3969252,1
+2021,2021-344,Oct,Fall from height,Fall from height,Khulna,22.593841,89.3126166,1
+2021,2021-345,Oct,Fall from height,Fall from height,Dhaka,23.7845102,90.4044192,1
+2021,2021-346,Oct,Electrocution,Electrocution,Dhaka,23.694,90.4805,1
+2021,2021-349,Oct,Toxic gas or suffocation,Toxic gas or suffocation,Tangail,24.2088512,89.9475127,2
+2021,2021-351,Oct,Electrocution,Electrocution,Khulna,22.7905,89.5125,2
+2021,2021-355,Nov,Fall from height,Fall from height,Gazipur,24.0360275,90.3962624,1
+2021,2021-359,Nov,Electrocution,Electrocution,Sunamganj,24.9,91.0167,1
+2021,2021-374,Nov,Fall from height,Fall from height,Dhaka,23.77934,90.33994,1
+2021,2021-376,Nov,Fall from height,Fall from height,Dhaka,23.8282405,90.3889622,1
+2021,2021-379,Nov,Electrocution,Electrocution,Khulna,22.8624819,89.5298607,1
+2021,2021-383,Dec,Electrocution,Electrocution,Sherpur,24.9218603,90.2197765,1
+2021,2021-386,Dec,Fall from height,Fall from height,Dhaka,23.7275,90.3895,1
+2021,2021-388,Dec,Struck or crushed by object,Struck or crushed by object,Munshiganj,23.5096267,90.4666789,1
+2021,2021-392,Dec,Electrocution,Electrocution,Gazipur,24.0737648,90.2098072,1
+2021,2021-394,Dec,Toxic gas or suffocation,Toxic gas or suffocation,Dhaka,23.6795,90.415,2
+2022,2022-1,Jan,Electrocution,Electrocution,Gazipur,24.2181967,90.4132165,1
+2022,2022-3,Jan,Fall from height,Fall from height,Rajshahi,24.368195,88.6376358,1
+2022,2022-11,Jan,Fall from height,Fall from height,Dhaka,23.7060692,90.4620313,1
+2022,2022-12,Jan,Fall from height,Fall from height,Dhaka,23.7619626,90.4164783,1
+2022,2022-15,Jan,Struck or crushed by object,Struck or crushed by object,Chattogram,22.318119,91.7782267,1
+2022,2022-20,Jan,Electrocution,Electrocution,Chattogram,22.2234686,91.8501234,1
+2022,2022-25,Jan,Fall from height,Fall from height,Dhaka,23.8449,90.4131,1
+2022,2022-27,Jan,Struck or crushed by object,Struck or crushed by object,Dhaka,23.80135,90.4337304,1
+2022,2022-35,Jan,Fall from height,Fall from height,Narayanganj,23.6532404,90.46734,1
+2022,2022-43,Feb,Struck or crushed by object,Struck or crushed by object,Dhaka,23.7601822,90.3947722,1
+2022,2022-46,Feb,Electrocution,Electrocution,Dhaka,23.7252085,90.3844418,1
+2022,2022-57,Feb,Electrocution,Electrocution,Dhaka,23.8247719,90.3764984,1
+2022,2022-60,Feb,Struck or crushed by object,Struck or crushed by object,Cox's Bazar,21.45269,91.96706,1
+2022,2022-66,Feb,Electrocution,Electrocution,Dhaka,23.8519373,90.4266584,1
+2022,2022-67,Feb,Electrocution,Electrocution,Dhaka,23.7106102,90.4349092,1
+2022,2022-95,Mar,Structural or earth collapse,Structural or earth collapse,Rajshahi,24.3882122,88.6186357,1
+2022,2022-96,Mar,Structural or earth collapse,Structural or earth collapse,Chuadanga,23.7805794,88.9533563,1
+2022,2022-106,Mar,Toxic gas or suffocation,Toxic gas or suffocation,Chuadanga,23.7602951,88.9489407,2
+2022,2022-126,Apr,Fall from height,Fall from height,Dhaka,23.8230667,90.3777861,1
+2022,2022-132,Apr,Fall from height,Fall from height,Jhenaidah,23.4071352,89.0105399,1
+2022,2022-140,Apr,Struck or crushed by object,Struck or crushed by object,Pabna,24.0717121,89.0515957,1
+2022,2022-150,Apr,Lightning,Other causes,Moulvibazar,24.3536,91.855,1
+2022,2022-151,Apr,Fall from height,Fall from height,Chattogram,22.6170686,91.6809283,1
+2022,2022-152,Apr,Structural or earth collapse,Structural or earth collapse,Rangamati,22.5472468,92.0009938,2
+2022,2022-158,Apr,Fall from height,Fall from height,Chattogram,22.2494,91.7961,1
+2022,2022-160,Apr,Electrocution,Electrocution,Jashore,23.2630483,89.020432,1
+2022,2022-161,Apr,Struck or crushed by object,Struck or crushed by object,Dhaka,23.7612256,90.420766,1
+2022,2022-167,Apr,Structural or earth collapse,Structural or earth collapse,Rangamati,22.625,92.195,1
+2022,2022-177,May,Structural or earth collapse,Structural or earth collapse,Tangail,24.2425,89.9369,2
+2022,2022-180,May,Toxic gas or suffocation,Toxic gas or suffocation,Chandpur,23.2508859,90.8498709,2
+2022,2022-181,May,Fall from height,Fall from height,Bhola,22.6758,90.6559,1
+2022,2022-188,May,Fall from height,Fall from height,Khulna,22.8456,89.5403,1
+2022,2022-191,May,Fall from height,Fall from height,Khulna,22.8052037,89.4194024,1
+2022,2022-199,May,Electrocution,Electrocution,Gazipur,23.9295,90.453,1
+2022,2022-201,Jun,Fall from height,Fall from height,Rajshahi,24.368195,88.6376358,1
+2022,2022-210,Jun,Fall from height,Fall from height,Dhaka,23.9102579,90.2866582,1
+2022,2022-211,Jun,Electrocution,Electrocution,Shariatpur,23.1390793,90.4396248,2
+2022,2022-234,Jun,Fall from height,Fall from height,Mymensingh,24.404776,90.3862699,1
+2022,2022-235,Jun,Toxic gas or suffocation,Toxic gas or suffocation,Rangpur,25.8079777,89.0355579,1
+2022,2022-236,Jun,Toxic gas or suffocation,Toxic gas or suffocation,Narsingdi,23.8481008,90.6701892,3
+2022,2022-239,Jun,Fall from height,Fall from height,Chattogram,22.3652,91.8165,1
+2022,2022-247,Jul,Electrocution,Electrocution,Mymensingh,24.6884385,90.5966222,1
+2022,2022-268,Jul,Struck or crushed by object,Struck or crushed by object,Gazipur,23.9890436,90.3823396,1
+2022,2022-277,Jul,Electrocution,Electrocution,Pabna,24.123724,89.0643215,1
+2022,2022-278,Jul,Toxic gas or suffocation,Toxic gas or suffocation,Faridpur,23.3905042,89.6812332,1
+2022,2022-279,Jul,Electrocution,Electrocution,Dhaka,23.7182214,90.367774,1
+2022,2022-289,Jul,Road crash,Road crash,Gopalganj,23.2660592,89.7591154,5
+2022,2022-307,Jul,Explosion,Other causes,Feni,23.0100149,91.3991863,3
+2022,2022-311,Jul,Road crash,Road crash,Mymensingh,24.5819327,90.3947216,1
+2022,2022-316,Aug,Fall from height,Fall from height,Narayanganj,23.5884223,90.4986166,1
+2022,2022-317,Aug,Fall from height,Fall from height,Dhaka,23.7488643,90.3478162,2
+2022,2022-320,Aug,Fall from height,Fall from height,Dhaka,23.6882723,90.4431618,1
+2022,2022-332,Aug,Fall from height,Fall from height,Dhaka,23.7279276,90.4216678,1
+2022,2022-333,Aug,Fall from height,Fall from height,Dhaka,23.8490912,90.3771895,1
+2022,2022-336,Aug,Electrocution,Electrocution,Bagerhat,22.703,89.742,1
+2022,2022-346,Aug,Toxic gas or suffocation,Toxic gas or suffocation,Chandpur,23.3710349,90.773285,1
+2022,2022-349,Aug,Fall from height,Fall from height,Jhalokathi,22.6407231,90.1986968,1
+2022,2022-355,Aug,Fall from height,Fall from height,Dhaka,23.6889,90.4028,1
+2022,2022-360,Aug,Fall from height,Fall from height,Dhaka,23.7791954,90.3736584,2
+2022,2022-365,Aug,Electrocution,Electrocution,Narayanganj,23.6797,90.5336,2
+2022,2022-366,Aug,Fall from height,Fall from height,Gazipur,23.9845353,90.3219053,1
+2022,2022-376,Sep,Fall from height,Fall from height,Dhaka,23.79378,90.376974,1
+2022,2022-377,Sep,Electrocution,Electrocution,Narayanganj,23.6237,90.5117,1
+2022,2022-393,Sep,Toxic gas or suffocation,Toxic gas or suffocation,Dinajpur,25.6611,88.7825,3
+2022,2022-405,Sep,Fall from height,Fall from height,Gazipur,23.889974,90.4073472,1
+2022,2022-410,Sep,Struck or crushed by object,Struck or crushed by object,Dhaka,23.7805462,90.4266584,1
+2022,2022-412,Sep,Electrocution,Electrocution,Chandpur,23.262,90.953,2
+2022,2022-415,Sep,Fall from height,Fall from height,Barguna,22.0416721,89.9673469,1
+2022,2022-417,Sep,Fall from height,Fall from height,Dhaka,23.7081385,90.4308484,1
+2022,2022-423,Oct,Electrocution,Electrocution,Gazipur,24.0987182,90.4384458,1
+2022,2022-437,Oct,Fall from height,Fall from height,Jashore,23.03083,89.3984305,1
+2022,2022-438,Oct,Structural or earth collapse,Structural or earth collapse,Khagrachhari,23.1193,91.9847,2
+2022,2022-446,Oct,Fall from height,Fall from height,Dhaka,23.77934,90.33994,1
+2022,2022-455,Oct,Fall from height,Fall from height,Dhaka,23.7747138,90.3531966,2
+2022,2022-457,Oct,Electrocution,Electrocution,Chandpur,23.448,90.653,1
+2022,2022-458,Oct,Road crash,Road crash,Gopalganj,23.2332488,89.7239097,1
+2022,2022-465,Oct,Electrocution,Electrocution,Narayanganj,23.7873084,90.658083,1
+2022,2022-475,Oct,Fall from height,Fall from height,Dhaka,23.8479013,90.257699,1
+2022,2022-476,Oct,Struck or crushed by object,Struck or crushed by object,Dhaka,23.7106102,90.4349092,1
+2022,2022-480,Nov,Road crash,Road crash,Kishoreganj,24.0550524,90.9830697,1
+2022,2022-502,Nov,Structural or earth collapse,Structural or earth collapse,Chattogram,22.458,91.729,1
+2022,2022-514,Dec,Electrocution,Electrocution,Narayanganj,23.697179,90.5073176,1
+2022,2022-521,Dec,Fall from height,Fall from height,Dhaka,23.7456148,90.4178201,1
+2023,2023-6,Jan,Road crash,Road crash,Tangail,24.4803918,89.9733745,1
+2023,2023-8,Jan,Electrocution,Electrocution,Chattogram,22.3338,91.8386,1
+2023,2023-24,Jan,Structural or earth collapse,Structural or earth collapse,Dhaka,23.7522418,90.4419828,1
+2023,2023-35,Jan,Road crash,Road crash,Gazipur,24.0112973,90.3219053,1
+2023,2023-40,Jan,Fall from height,Fall from height,Bogura,24.8481,89.373,1
+2023,2023-60,Feb,Fall from height,Fall from height,Chattogram,22.3460905,91.8618814,3
+2023,2023-66,Feb,Electrocution,Electrocution,Nilphamari,25.9247487,88.8790879,1
+2023,2023-73,Feb,Structural or earth collapse,Structural or earth collapse,Gazipur,24.200673,90.4736433,2
+2023,2023-74,Feb,Toxic gas or suffocation,Toxic gas or suffocation,Chattogram,22.44,91.848,2
+2023,2023-80,Feb,Structural or earth collapse,Structural or earth collapse,Mymensingh,24.4047813,90.386234,1
+2023,2023-84,Feb,Fall from height,Fall from height,Dhaka,23.751,90.426,1
+2023,2023-88,Feb,Fall from height,Fall from height,Dhaka,23.7024528,90.4260691,1
+2023,2023-91,Feb,Fall from height,Fall from height,Dhaka,23.8042,90.3667,2
+2023,2023-94,Mar,Fall from height,Fall from height,Chattogram,22.5261212,92.0738737,1
+2023,2023-116,Mar,Electrocution,Electrocution,Patuakhali,22.3596943,90.3413734,1
+2023,2023-121,Mar,Struck or crushed by object,Struck or crushed by object,Gazipur,23.9914,90.3945,1
+2023,2023-123,Mar,Electrocution,Electrocution,Bagerhat,22.6489,89.8453,1
+2023,2023-130,Mar,Fall from height,Fall from height,Sylhet,24.9012678,91.8540606,1
+2023,2023-143,Apr,Electrocution,Electrocution,Gazipur,24.1996574,90.4809098,3
+2023,2023-145,Apr,Fall from height,Fall from height,Naogaon,24.7697,88.6594,1
+2023,2023-150,Apr,Electrocution,Electrocution,Sylhet,24.8219613,92.1585314,1
+2023,2023-152,Apr,Electrocution,Electrocution,Narsingdi,24.1408576,90.7031015,1
+2023,2023-156,Apr,Fall from height,Fall from height,Nilphamari,26.1016094,88.8214984,1
+2023,2023-158,Apr,Structural or earth collapse,Structural or earth collapse,Chattogram,22.3737237,91.7810304,1
+2023,2023-162,Apr,Electrocution,Electrocution,Sylhet,25.0881669,91.7550986,1
+2023,2023-164,Apr,Fall from height,Fall from height,Dhaka,23.7106102,90.4349092,1
+2023,2023-172,Apr,Toxic gas or suffocation,Toxic gas or suffocation,Moulvibazar,24.5971882,92.1140094,2
+2023,2023-173,Apr,Fall from height,Fall from height,Jashore,22.9083858,89.2193983,1
+2023,2023-175,Apr,Fall from height,Fall from height,Magura,23.4855,89.4198,1
+2023,2023-176,Apr,Electrocution,Electrocution,Dhaka,23.7612256,90.420766,1
+2023,2023-184,Apr,Electrocution,Electrocution,Sylhet,25.1326786,91.7189096,1
+2023,2023-191,Apr,Electrocution,Electrocution,Cox's Bazar,21.0249,92.24009,1
+2023,2023-199,May,Road crash,Road crash,Pirojpur,22.7167,89.9667,1
+2023,2023-200,May,Fall from height,Fall from height,Dhaka,23.936313,90.274394,1
+2023,2023-201,May,Fall from height,Fall from height,Gopalganj,23.2332488,89.7239097,1
+2023,2023-202,May,Fall from height,Fall from height,Dhaka,23.7210936,90.3955138,1
+2023,2023-207,May,Fall from height,Fall from height,Dhaka,23.6882723,90.4431618,2
+2023,2023-209,May,Electrocution,Electrocution,Madaripur,23.1708654,90.1705687,1
+2023,2023-211,May,Road crash,Road crash,Dhaka,23.7795797,90.3983963,1
+2023,2023-229,May,Explosion,Other causes,Bandarban,21.8210961,92.435696,1
+2023,2023-234,May,Fall from height,Fall from height,Khulna,22.8456,89.5344,1
+2023,2023-237,May,Fall from height,Fall from height,Narayanganj,23.7888817,90.5741101,1
+2023,2023-240,May,Toxic gas or suffocation,Toxic gas or suffocation,Dhaka,23.8103,90.4125,2
+2023,2023-241,May,Fall from height,Fall from height,Narayanganj,23.6237484,90.4998615,1
+2023,2023-243,Jun,Structural or earth collapse,Structural or earth collapse,Faridpur,23.4537695,89.9066314,3
+2023,2023-254,Jun,Electrocution,Electrocution,Noakhali,22.9874648,91.2337578,2
+2023,2023-256,Jun,Road crash,Road crash,Sylhet,24.776,91.824,15
+2023,2023-257,Jun,Struck or crushed by object,Struck or crushed by object,Madaripur,23.1649342,90.1939114,1
+2023,2023-272,Jun,Road crash,Road crash,Chuadanga,23.7576626,88.9460252,1
+2023,2023-273,Jun,Electrocution,Electrocution,Chandpur,23.2249389,90.654728,1
+2023,2023-282,Jun,Fall from height,Fall from height,Dhaka,23.7641281,90.4466991,3
+2023,2023-285,Jun,Toxic gas or suffocation,Toxic gas or suffocation,Rangpur,25.7438934,89.2755983,2
+2023,2023-287,Jun,Struck or crushed by object,Struck or crushed by object,Dhaka,23.6993309,90.4938977,4
+2023,2023-310,Jul,Fall from height,Fall from height,Dhaka,23.6883,90.4432,1
+2023,2023-330,Jul,Struck or crushed by object,Struck or crushed by object,Jashore,22.9561427,88.9653226,1
+2023,2023-334,Jul,Struck or crushed by object,Struck or crushed by object,Narayanganj,23.6642978,90.4997973,2
+2023,2023-338,Jul,Fall from height,Fall from height,Manikganj,23.8617,90.0003,1
+2023,2023-353,Jul,Electrocution,Electrocution,Gazipur,23.9210751,90.5668873,1
+2023,2023-355,Jul,Toxic gas or suffocation,Toxic gas or suffocation,Satkhira,22.6458429,89.1808508,2
+2023,2023-360,Jul,Fall from height,Fall from height,Sylhet,24.9172232,91.8319132,1
+2023,2023-368,Jul,Structural or earth collapse,Structural or earth collapse,Gazipur,23.889974,90.4073472,3
+2023,2023-370,Jul,Electrocution,Electrocution,Jhalokathi,22.6407231,90.1986968,1
+2023,2023-372,Aug,Road crash,Road crash,Netrakona,24.7536659,90.7566513,1
+2023,2023-373,Aug,Road crash,Road crash,Bagerhat,22.773,89.685,1
+2023,2023-378,Aug,Structural or earth collapse,Structural or earth collapse,Netrakona,25.0885715,90.8651303,1
+2023,2023-394,Aug,Electrocution,Electrocution,Kushtia,23.8033041,89.2894733,1
+2023,2023-412,Aug,Fall from height,Fall from height,Munshiganj,23.5815501,90.6390943,2
+2023,2023-419,Aug,Fall from height,Fall from height,Dhaka,23.7975,90.35,1
+2023,2023-426,Aug,Road crash,Road crash,Jhenaidah,23.5006951,89.1670282,1
+2023,2023-436,Aug,Electrocution,Electrocution,Naogaon,24.8597,88.5678,1
+2023,2023-438,Aug,Fall from height,Fall from height,Gazipur,23.9210751,90.5668873,1
+2023,2023-441,Aug,Fall from height,Fall from height,Pabna,24.0132789,89.2796812,2
+2023,2023-455,Sep,Electrocution,Electrocution,Chattogram,22.4452137,91.868421,1
+2023,2023-458,Sep,Electrocution,Electrocution,Faridpur,23.5133264,90.0093266,1
+2023,2023-466,Sep,Electrocution,Electrocution,Brahmanbaria,24.0713523,91.1377008,3
+2023,2023-467,Sep,Road crash,Road crash,Chattogram,22.2337164,91.8659809,1
+2023,2023-473,Sep,Electrocution,Electrocution,Dhaka,23.9071935,90.2155668,2
+2023,2023-478,Sep,Electrocution,Electrocution,Barishal,22.7775958,90.1671734,1
+2023,2023-479,Sep,Road crash,Road crash,Bhola,22.5894683,90.6589257,1
+2023,2023-481,Sep,Fall from height,Fall from height,Dhaka,23.7612256,90.420766,1
+2023,2023-482,Sep,Electrocution,Electrocution,Brahmanbaria,23.966,91.108,1
+2023,2023-487,Sep,Fall from height,Fall from height,Dhaka,23.6993309,90.4938977,1
+2023,2023-488,Sep,Electrocution,Electrocution,Khulna,22.8281662,89.5371409,1
+2023,2023-491,Sep,Electrocution,Electrocution,Khulna,22.9420131,89.4068138,1
+2023,2023-505,Sep,Toxic gas or suffocation,Toxic gas or suffocation,Gazipur,24.0268503,90.2743435,2
+2023,2023-509,Sep,Struck or crushed by object,Struck or crushed by object,Gaibandha,25.513,89.643,1
+2023,2023-510,Sep,Electrocution,Electrocution,Dhaka,23.7173513,90.4178201,1
+2023,2023-517,Sep,Fall from height,Fall from height,Bagerhat,22.785,89.665,1
+2023,2023-519,Sep,Fall from height,Fall from height,Pabna,24.0164424,89.242389,2
+2023,2023-523,Sep,Electrocution,Electrocution,Jashore,23.1778945,89.1800385,1
+2023,2023-524,Oct,Toxic gas or suffocation,Toxic gas or suffocation,Feni,23.0333,91.5167,2
+2023,2023-528,Oct,Electrocution,Electrocution,Madaripur,23.3881799,90.2010233,1
+2023,2023-536,Oct,Road crash,Road crash,Nilphamari,25.9485395,88.8373514,1
+2023,2023-540,Oct,Road crash,Road crash,Munshiganj,23.5453758,90.2979384,1
+2023,2023-547,Oct,Fall from height,Fall from height,Chattogram,22.0517344,92.1302944,1
+2023,2023-555,Oct,Electrocution,Electrocution,Joypurhat,25.0385295,89.1195531,1
+2023,2023-560,Oct,Electrocution,Electrocution,Jhenaidah,23.4074813,89.0119706,2
+2023,2023-562,Oct,Fall from height,Fall from height,Munshiganj,23.510463,90.466321,1
+2023,2023-564,Oct,Structural or earth collapse,Structural or earth collapse,Patuakhali,21.9878266,90.2526163,1
+2023,2023-566567,Oct,Road crash,Road crash,Rangpur,25.5925895,89.271116,1
+2023,2023-580,Nov,Fall from height,Fall from height,Dhaka,23.829292,90.3641364,2
+2023,2023-587,Nov,Electrocution,Electrocution,Mymensingh,24.4572563,90.5486745,1
+2023,2023-588,Nov,Fall from height,Fall from height,Patuakhali,22.4192529,90.5565138,1
+2023,2023-593,Nov,Road crash,Road crash,Thakurgaon,25.8920465,88.2582857,2
+2023,2023-594,Nov,Fall from height,Fall from height,Nilphamari,25.7780313,88.8976263,1
+2023,2023-596,Nov,Fall from height,Fall from height,Chattogram,22.2337164,91.8659809,1
+2023,2023-609,Nov,Road crash,Road crash,Bogura,24.8481221,89.3730255,1
+2023,2023-614,Nov,Fall from height,Fall from height,Gazipur,24.0777777,90.2097729,1
+2023,2023-616,Nov,Electrocution,Electrocution,Noakhali,22.3667,91.125,1
+2023,2023-624,Nov,Electrocution,Electrocution,Chattogram,22.1000319,92.0812289,1
+2023,2023-635,Nov,Road crash,Road crash,Madaripur,23.035,90.212,1
+2023,2023-638,Dec,Road crash,Road crash,Rangamati,23.3819926,92.2938229,1
+2023,2023-640,Dec,Road crash,Road crash,Gopalganj,23.2331635,89.7239244,1
+2023,2023-645,Dec,Fall from height,Fall from height,Dhaka,23.8921544,90.3235215,1
+2023,2023-654,Dec,Electrocution,Electrocution,Dhaka,23.7723767,90.4225336,1
+2023,2023-683,Dec,Road crash,Road crash,Narsingdi,23.9667,90.8833,1
+2023,2023-684,Dec,Structural or earth collapse,Structural or earth collapse,Jashore,23.03083,89.3984305,1
+2023,2023-690,Dec,Toxic gas or suffocation,Toxic gas or suffocation,Gazipur,24.2074603,90.4800732,2
+2023,2023-691,Dec,Structural or earth collapse,Structural or earth collapse,Cox's Bazar,21.6667,92.075,1
+2023,2023-692,Dec,Structural or earth collapse,Structural or earth collapse,Satkhira,22.3299999,89.1,1
+2023,2023-708,Dec,Fall from height,Fall from height,Dhaka,23.8230186,90.3954387,1
+2023,2023-711,Dec,Road crash,Road crash,Laxmipur,23.0673217,90.8698967,1
+2023,2023-715,Nov,Fall from height,Fall from height,Dhaka,23.7382053,90.4072168,2
+2023,2023-716,Dec,Structural or earth collapse,Structural or earth collapse,Dhaka,23.7382053,90.4072168,1
+2024,2024-14,Jan,Fall from height,Fall from height,Dhaka,23.7641281,90.4466991,1
+2024,2024-21,Jan,Fall from height,Fall from height,Chuadanga,23.6422149,88.8437038,1
+2024,2024-53,Jan,Electrocution,Electrocution,Barishal,22.6767851,90.3557011,1
+2024,2024-60,Feb,Electrocution,Electrocution,Noakhali,22.9455622,91.1164189,3
+2024,2024-112,Feb,Electrocution,Electrocution,Khulna,22.806,89.563,1
+2024,2024-122,Feb,Fall from height,Fall from height,Habiganj,24.1219357,91.312668,1
+2024,2024-126,Feb,Fall from height,Fall from height,Chattogram,22.2439381,92.0125527,1
+2024,2024-129,Mar,Road crash,Road crash,Rangamati,22.5472468,92.0009938,4
+2024,2024-133,Mar,Road crash,Road crash,Faridpur,23.3905042,89.6812332,2
+2024,2024-144,Mar,Road crash,Road crash,Dinajpur,25.5096847,88.8827009,1
+2024,2024-149,Mar,Road crash,Road crash,Shariatpur,23.2195505,90.3482463,1
+2024,2024-175,Mar,Fall from height,Fall from height,Dhaka,23.7208807,90.4832702,1
+2024,2024-176,Mar,Electrocution,Electrocution,Dhaka,23.7134825,90.4702895,1
+2024,2024-181,Mar,Road crash,Road crash,Noakhali,22.8710127,91.2746607,1
+2024,2024-183,Mar,Electrocution,Electrocution,Narail,23.0431,89.6286,1
+2024,2024-208,Apr,Structural or earth collapse,Structural or earth collapse,Sirajganj,24.3925385,89.7057076,1
+2024,2024-212,Apr,Road crash,Road crash,Gazipur,23.9905079,90.3877184,1
+2024,2024-233,Apr,Fall from height,Fall from height,Dhaka,23.7333,90.3694,1
+2024,2024-241,Apr,Fall from height,Fall from height,Chattogram,22.3417433,91.8352306,1
+2024,2024-252,Apr,Fall from height,Fall from height,Dhaka,23.8772544,90.4136962,1
+2024,2024-253,Apr,Road crash,Road crash,Rangamati,23.3819926,92.2938229,4
+2024,2024-263,Apr,Electrocution,Electrocution,Munshiganj,23.5466164,90.4858378,1
+2024,2024-271,May,Electrocution,Electrocution,Barishal,22.8260701,90.5269639,1
+2024,2024-277,May,Road crash,Road crash,Gazipur,24.2206888,90.4122717,2
+2024,2024-293,May,Lightning,Other causes,Shariatpur,23.3334622,90.3217192,1
+2024,2024-294,May,Electrocution,Electrocution,Jashore,23.044891,88.901634,1
+2024,2024-301,May,Electrocution,Electrocution,Dhaka,23.7209366,90.4832192,1
+2024,2024-302,May,Electrocution,Electrocution,Bagerhat,22.668,89.79,1
+2024,2024-317,May,Fall from height,Fall from height,Narayanganj,23.6465186,90.4761893,1
+2024,2024-320,May,Fall from height,Fall from height,Dhaka,23.7356479,90.4304237,3
+2024,2024-329,May,Toxic gas or suffocation,Toxic gas or suffocation,Gopalganj,23.2263235,89.7881548,2
+2024,2024-336,May,Electrocution,Electrocution,Dhaka,23.7436132,90.3850875,1
+2024,2024-337,May,Road crash,Road crash,Bandarban,21.75,92.11,1
+2024,2024-339,May,Fall from height,Fall from height,Kishoreganj,24.0550524,90.9830697,1
+2024,2024-341,May,Electrocution,Electrocution,Dhaka,23.7612256,90.420766,1
+2024,2024-346,May,Fall from height,Fall from height,Gazipur,23.9013425,90.4075508,1
+2024,2024-348,May,Fall from height,Fall from height,Dhaka,23.7208807,90.4832702,1
+2024,2024-359,Jun,Electrocution,Electrocution,Dhaka,23.7185549,90.4911456,1
+2024,2024-364,Jun,Fall from height,Fall from height,Dhaka,23.8550847,90.3583606,1
+2024,2024-435,Jul,Fall from height,Fall from height,Dhaka,23.7285965,90.385521,1
+2024,2024-436,Jul,Electrocution,Electrocution,Dhaka,23.8260341,90.365699,1
+2024,2024-438,Jul,Fall from height,Fall from height,Dhaka,23.8258759,90.4390353,1
+2024,2024-449,Jul,Fall from height,Fall from height,Dhaka,23.8206687,90.4396248,1
+2024,2024-455,Jul,Fall from height,Fall from height,Kushtia,24.0383446,88.8214984,1
+2024,2024-459,Jul,Electrocution,Electrocution,Dhaka,23.7106102,90.4349092,1
+2024,2024-465,Jul,Fall from height,Fall from height,Dhaka,23.7208807,90.4832702,1
+2024,2024-483,Aug,Electrocution,Electrocution,Chattogram,22.3414146,91.8269573,1
+2024,2024-487,Aug,Struck or crushed by object,Struck or crushed by object,Dhaka,23.7106102,90.4349092,1
+2024,2024-489,Aug,Electrocution,Electrocution,Chattogram,22.688,91.79,1
+2024,2024-498,Sep,Fall from height,Fall from height,Dhaka,23.8631088,90.3980984,3
+2024,2024-499,Sep,Fall from height,Fall from height,Dhaka,23.7641281,90.4466991,1
+2024,2024-506,Sep,Road crash,Road crash,Bagerhat,22.652,89.797,2
+2024,2024-511,Sep,Fall from height,Fall from height,Khulna,22.8389711,89.5388776,3
+2024,2024-512,Sep,Structural or earth collapse,Structural or earth collapse,Shariatpur,23.2195505,90.3482463,1
+2024,2024-528,Sep,Fall from height,Fall from height,Chattogram,22.4530972,92.0775512,1
+2024,2024-530,Oct,Electrocution,Electrocution,Chattogram,22.0667453,91.938534,1
+2024,2024-539,Oct,Electrocution,Electrocution,Jashore,23.2630483,89.020432,1
+2024,2024-546,Oct,Toxic gas or suffocation,Toxic gas or suffocation,Dhaka,23.8479013,90.257699,2
+2024,2024-550,Oct,Fall from height,Fall from height,Chattogram,22.6330945,91.7938342,1
+2024,2024-551,Oct,Electrocution,Electrocution,Sylhet,25.0088198,92.2556543,1
+2024,2024-565,Nov,Fall from height,Fall from height,Dhaka,23.7291,90.4292,1
+2024,2024-567,Nov,Structural or earth collapse,Structural or earth collapse,Patuakhali,21.8182277,90.1397812,2
+2024,2024-572,Nov,Electrocution,Electrocution,Dhaka,23.7106102,90.4349092,1
+2024,2024-580,Nov,Fall from height,Fall from height,Dhaka,23.7106102,90.4349092,1
+2024,2024-581,Nov,Fall from height,Fall from height,Dhaka,23.7641281,90.4466991,1
+2024,2024-582,Nov,Fall from height,Fall from height,Narayanganj,23.6422928,90.4816582,1
+2024,2024-583,Nov,Fall from height,Fall from height,Dhaka,23.694481,90.4747081,1
+2024,2024-586,Nov,Fall from height,Fall from height,Dhaka,23.7820135,90.4231221,1
+2024,2024-596,Dec,Fall from height,Fall from height,Dhaka,23.7285918,90.38543,1
+2024,2024-628,Dec,Electrocution,Electrocution,Brahmanbaria,24.1953565,91.1984625,1
+2024,2024-632,Dec,Electrocution,Electrocution,Narayanganj,23.6894656,90.484115,2
+2025,2025-8,Jan,Fall from height,Fall from height,Netrakona,25.0137345,90.6472738,1
+2025,2025-10,Jan,Fall from height,Fall from height,Dhaka,23.7457,90.3947,1
+2025,2025-20,Jan,Fall from height,Fall from height,Rajshahi,24.3636,88.6284,1
+2025,2025-21,Jan,Fall from height,Fall from height,Dhaka,23.7382053,90.4072168,1
+2025,2025-29,Jan,Road crash,Road crash,Cumilla,23.5305478,90.7928625,1
+2025,2025-39,Feb,Fall from height,Fall from height,Sylhet,24.9172232,91.8319132,1
+2025,2025-41,Feb,Electrocution,Electrocution,Chuadanga,23.634447,88.8494032,1
+2025,2025-48,Feb,Road crash,Road crash,Gopalganj,23.0275813,89.8539782,1
+2025,2025-50,Feb,Fall from height,Fall from height,Bagerhat,22.9259681,89.8109317,1
+2025,2025-56,Feb,Road crash,Road crash,Dhaka,23.7492397,90.4514161,1
+2025,2025-58,Feb,Struck or crushed by object,Struck or crushed by object,Cox's Bazar,21.8129972,91.9172519,1
+2025,2025-62,Feb,Road crash,Road crash,Gopalganj,23.212367,89.702771,1
+2025,2025-71,Feb,Electrocution,Electrocution,Kishoreganj,24.324808,90.682893,1
+2025,2025-75,Feb,Road crash,Road crash,Feni,23.0100149,91.3991863,6
+2025,2025-96,Feb,Fall from height,Fall from height,Narayanganj,23.6422928,90.4816582,1
+2025,2025-108,Mar,Fall from height,Fall from height,Laxmipur,22.9446622,90.8281817,1
+2025,2025-109,Mar,Electrocution,Electrocution,Gazipur,23.999,90.4135,1
+2025,2025-114,Mar,Electrocution,Electrocution,Gopalganj,23.0275813,89.8539782,2
+2025,2025-116,Mar,Electrocution,Electrocution,Dhaka,23.7182214,90.367774,1
+2025,2025-118,Mar,Fall from height,Fall from height,Dhaka,23.7333191,90.4265487,1
+2025,2025-119,Mar,Road crash,Road crash,Kishoreganj,24.1367698,90.9116263,1
+2025,2025-128,Mar,Fall from height,Fall from height,Khulna,22.9005524,89.5023565,1
+2025,2025-129,Mar,Electrocution,Electrocution,Chuadanga,23.5547509,88.7866662,1
+2025,2025-139,Mar,Fall from height,Fall from height,Khulna,22.8373287,89.5400472,1
+2025,2025-144,Mar,Structural or earth collapse,Structural or earth collapse,Sirajganj,24.4615545,89.7053442,2
+2025,2025-152,Mar,Fall from height,Fall from height,Satkhira,22.7216002,89.0682631,1
+2025,2025-180,Apr,Fall from height,Fall from height,Dhaka,23.7128334,90.4378564,1
+2025,2025-208,Apr,Struck or crushed by object,Struck or crushed by object,Gazipur,24.2294,90.5175,1
+2025,2025-214,Apr,Electrocution,Electrocution,Cox's Bazar,21.8129972,91.9172519,1
+2025,2025-218,Apr,Structural or earth collapse,Structural or earth collapse,Manikganj,23.8897,89.9403,1
+2025,2025-219,Apr,Electrocution,Electrocution,Dhaka,23.8490912,90.3771895,1
+2025,2025-255,May,Electrocution,Electrocution,Cox's Bazar,21.6898773,91.9979411,1
+2025,2025-261,May,Fall from height,Fall from height,Patuakhali,22.3596943,90.3413734,1
+2025,2025-271,May,Structural or earth collapse,Structural or earth collapse,Gaibandha,25.2810306,89.3532721,1
+2025,2025-272,May,Electrocution,Electrocution,Patuakhali,22.445,90.585,1
+2025,2025-274,May,Electrocution,Electrocution,Pabna,24.058,89.532,1
+2025,2025-277,May,Fall from height,Fall from height,Jashore,23.1640643,89.20645,1
+2025,2025-280,May,Fall from height,Fall from height,Bagerhat,22.9266143,89.8060068,1
+2025,2025-286,May,Fall from height,Fall from height,Bagerhat,22.9266143,89.8060068,1
+2025,2025-295,May,Electrocution,Electrocution,Cumilla,23.6004277,90.8153224,1
+2025,2025-296,May,Electrocution,Electrocution,Cumilla,23.6004277,90.8153224,1
+2025,2025-298,May,Electrocution,Electrocution,Cumilla,23.4892481,91.0083637,1
+2025,2025-308,May,Road crash,Road crash,Faridpur,23.3905042,89.6812332,1
+2025,2025-309,May,Electrocution,Electrocution,Jhenaidah,23.3469,88.9136,1
+2025,2025-310,May,Struck or crushed by object,Struck or crushed by object,Dhaka,23.8191441,90.4525954,1
+2025,2025-314,May,Structural or earth collapse,Structural or earth collapse,Gazipur,24.0777834,90.2097614,1
+2025,2025-315,May,Structural or earth collapse,Structural or earth collapse,Patuakhali,22.4647247,90.3827473,1
+2025,2025-320,Jun,Lightning,Other causes,Dhaka,23.9101983,90.3172039,1
+2025,2025-322,Jun,Struck or crushed by object,Struck or crushed by object,Jashore,23.03083,89.3984305,1
+2025,2025-361,Jun,Road crash,Road crash,Kishoreganj,24.0550524,90.9830697,1
+2025,2025-367,Jun,Electrocution,Electrocution,Kushtia,24.0031127,88.8759694,1
+2025,2025-371,Jun,Road crash,Road crash,Nilphamari,25.9485395,88.8373514,2
+2025,2025-380,Jun,Road crash,Road crash,Kushtia,24.03,88.985,1
+2025,2025-386,Jul,Fall from height,Fall from height,Jashore,23.1681,89.2116,3
+2025,2025-392,Jul,Struck or crushed by object,Struck or crushed by object,Dhaka,23.727598,90.3981431,1
+2025,2025-413,Jul,Electrocution,Electrocution,Habiganj,24.5687429,91.5283396,1
+2025,2025-425,Jul,Electrocution,Electrocution,Dhaka,23.7208807,90.4832702,2
+2025,2025-428,Jul,Fall from height,Fall from height,Chattogram,22.3350816,91.8378897,3
+2025,2025-432,Jul,Toxic gas or suffocation,Toxic gas or suffocation,Jamalpur,24.8940447,89.7780016,2
+2025,2025-451,Jul,Road crash,Road crash,Rangamati,22.95,92.15,1
+2025,2025-459,Aug,Fall from height,Fall from height,Dhaka,23.8797704,90.2680999,1
+2025,2025-466,Aug,Fall from height,Fall from height,Dhaka,23.7805462,90.4266584,1
+2025,2025-467,Aug,Fall from height,Fall from height,Dhaka,23.7641281,90.4466991,1
+2025,2025-469,Aug,Drowning,Other causes,Narail,23.180944,89.6476857,1
+2025,2025-481,Aug,Structural or earth collapse,Structural or earth collapse,Netrakona,24.8848979,90.7322853,3
+2025,2025-484,Aug,Electrocution,Electrocution,Chattogram,22.0254192,91.9463185,1
+2025,2025-488,Aug,Electrocution,Electrocution,Manikganj,23.9239053,90.0233208,1
+2025,2025-489,Aug,Electrocution,Electrocution,Dhaka,23.8110194,90.433141,3
+2025,2025-506,Aug,Electrocution,Electrocution,Dhaka,23.605,90.145,1
+2025,2025-507,Aug,Fall from height,Fall from height,Dhaka,23.755841,90.4319797,1
+2025,2025-509,Aug,Toxic gas or suffocation,Toxic gas or suffocation,Chattogram,22.2964332,91.9779193,2
+2025,2025-512,Aug,Drowning,Other causes,Satkhira,22.9146773,89.0130972,1
+2025,2025-516,Aug,Electrocution,Electrocution,Dhaka,23.7182214,90.367774,1
+2025,2025-522,Sep,Toxic gas or suffocation,Toxic gas or suffocation,Munshiganj,23.5466164,90.4858378,3
+2025,2025-524,Sep,Fall from height,Fall from height,Dhaka,23.7105162,90.3800673,1
+2025,2025-543,Sep,Fall from height,Fall from height,Chuadanga,23.551802,88.9399025,1
+2025,2025-548,Sep,Fall from height,Fall from height,Chattogram,22.3693,91.8257,1
+2025,2025-551,Sep,Electrocution,Electrocution,Munshiganj,23.5815501,90.6390943,1
+2025,2025-569,Oct,Road crash,Road crash,Chattogram,22.7652239,91.57863,1
+2025,2025-606,Oct,Electrocution,Electrocution,Madaripur,23.1649342,90.1939114,1
+2025,2025-607,Oct,Road crash,Road crash,Bhola,22.3404052,90.7347111,1
+2025,2025-615,Oct,Fall from height,Fall from height,Narayanganj,23.635,90.493,1
+2025,2025-622,Oct,Electrocution,Electrocution,Dhaka,23.7461495,90.3742307,1
+2025,2025-633,Nov,Fall from height,Fall from height,Dhaka,23.8490912,90.3771895,1
+2025,2025-634,Nov,Electrocution,Electrocution,Bagerhat,22.785,89.69,1
+2025,2025-638,Nov,Electrocution,Electrocution,Narayanganj,23.6422928,90.4816582,1
+2025,2025-640,Nov,Electrocution,Electrocution,Jashore,22.8772675,89.2027456,1
+2025,2025-649,Nov,Road crash,Road crash,Chapainawabganj,24.6755391,88.155136,1
+2025,2025-651,Nov,Road crash,Road crash,Brahmanbaria,24.0394,91.2014,1
+2025,2025-658,Nov,Electrocution,Electrocution,Noakhali,22.8356388,91.2029712,1
+2025,2025-661,Nov,Electrocution,Electrocution,Narayanganj,23.8,90.6167,1
+2025,2025-667,Nov,Road crash,Road crash,Cumilla,23.5305478,90.7928625,2
+2025,2025-671,Nov,Fall from height,Fall from height,Dhaka,23.7168525,90.3957903,1
+2025,2025-675,Dec,Road crash,Road crash,Gazipur,24.0268503,90.2743435,1
+2025,2025-678,Dec,Electrocution,Electrocution,Manikganj,23.9647,90.0439,1
+2025,2025-681,Dec,Fall from height,Fall from height,Gazipur,24.200673,90.4736433,1
+2025,2025-697,Dec,Fall from height,Fall from height,Dhaka,23.905154,90.2200451,1

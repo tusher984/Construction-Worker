@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Falling without a net</title>
+<meta name="description" content="At least 628 construction workers were killed on the job in Bangladesh between 2021 and 2025">
+<!-- PREVIEW ONLY: stand-ins for Netra's tokens and dark-mode switch, so story.html renders outside netra.news. -->
+<link rel="stylesheet" href="preview-tokens.css">
+<script src="preview-theme.js"></script>
+<style>
+body{margin:0;background:var(--surface-page)}
+/* Placeholders for netra.news's own header and footer, which stay as they are on the site. Preview only.
+   The header bar floats over the top of the page like Netra's masthead, in the space the story leaves for it. */
+html{--ntr-head-height:48px}
+.site-bar{font:600 13px/1.4 var(--font-caption);letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);text-align:center}
+.site-bar.head{position:absolute;inset:0 0 auto;z-index:50;height:max(var(--ntr-head-height),clamp(44px,6vh,60px));display:flex;align-items:center;justify-content:center;background:var(--surface-page);border-bottom:1px solid var(--surface-placeholder)}
+.site-bar.foot{background:var(--surface-sunken);padding:56px 20px}
+</style>
+</head>
+<body>
+<div class="site-bar head">Netra News site header stays here</div>
+<!-- STORY START: story.html is loaded here, exactly as it will sit between the header and footer on netra.news -->
+<div class="gh-content" id="story-root"></div>
+<!-- STORY END -->
+<div class="site-bar foot">Netra News site footer stays here</div>
+<script>
+// Loads story.html (the file that goes on netra.news) so this preview always shows the current version.
+fetch('story.html').then(function(r){return r.text()}).then(function(html){
+  var root=document.getElementById('story-root');
+  root.innerHTML=html;
+  root.querySelectorAll('script').forEach(function(old){var s=document.createElement('script');s.textContent=old.textContent;old.replaceWith(s)});
+});
+</script>
+</body>
+</html>

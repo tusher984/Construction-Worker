@@ -1,0 +1,37 @@
+/* PREVIEW ONLY — remove on netra.news.
+   Stand-in for Netra's main CSS so this draft renders outside the site.
+   Values are approximate; on netra.news the real :root tokens and html.dark-mode rules apply and nothing here is needed. */
+:root{
+  --color-primary:#1f4e78;
+  --accent-fill:#1f4e78;
+  --on-accent:#ffffff;
+  --surface-page:#ffffff;
+  --surface-raised:#ffffff;
+  --surface-sunken:#f3f4f5;
+  --surface-placeholder:#e3e5e8;
+  --text-strong:#111315;
+  --text-body:#222528;
+  --text-default:#33373b;
+  --text-muted:#5d6268;
+  --text-faint:#9aa0a6;
+  --ntr-home-line:#d9dce0;
+  --font-heading:museo-sans,"Helvetica Neue",Arial,sans-serif;
+  --font-body:utopia-std,Georgia,"Times New Roman",serif;
+  --font-caption:museo-sans,"Helvetica Neue",Arial,sans-serif;
+}
+html.dark-mode{
+  --color-primary:#6ea8d8;
+  --accent-fill:#1f4e78;
+  --on-accent:#ffffff;
+  --surface-page:#151719;
+  --surface-raised:#1c1f22;
+  --surface-sunken:#1e2124;
+  --surface-placeholder:#2b2f33;
+  --text-strong:#f2f3f4;
+  --text-body:#dfe1e3;
+  --text-default:#cfd2d5;
+  --text-muted:#a2a7ad;
+  --text-faint:#6c7278;
+  --ntr-home-line:#33373b;
+}
+html,body{margin:0;background:var(--surface-page)}
