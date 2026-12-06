@@ -6,6 +6,7 @@ Construction workers killed and injured on the job in Bangladesh and abroad, and
 
 - `story.html`: the story page that goes on netra.news. Paste it between the site header and footer (on Ghost, into one HTML card). Instructions are at the top of the file.
 - `css/story.css`: all the story's styles.
+- `js/embeds.js`: passes the site's dark mode to the linked chart pages.
 - `js/map.js`: the upazila map's filters and tooltips, with the incident data.
 - `charts/`: each chart as its own page, to view or embed on its own: `insab-deaths-by-year.html`, `causes-of-death.html` (all five years), `causes-of-death-by-year.html`, `brac-returnee-problems.html`, `map-incidents.html`.
 - `index.html` and `preview.html`: the live preview. They load `story.html`, so the preview always shows the current version. Not for netra.news.
@@ -16,6 +17,6 @@ Construction workers killed and injured on the job in Bangladesh and abroad, and
 
 The story opens with its own lead block with the headline set on it, so the page template should not print its own title or feature image above it.
 
-The INSAB, causes and BRAC charts are exports from the Netra chart tool; each carries its own code and shows anywhere.
+The INSAB, causes and BRAC charts are Netra chart-tool exports kept as separate pages in `charts/`; story.html only links them (iframes). Upload `charts/` too and point the iframe src at it. `js/embeds.js` tells them to follow the site's dark mode.
 
 Charts: INSAB deaths by year (2008-2023), causes of death (SRS, 2021-2025), map of incidents (SRS), and the five most common problems among BRAC-supported returnees.

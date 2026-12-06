@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>More than 100 deaths in 14 of 16 years</title>
-<style>html{background:#e5eff5}body{margin:0;padding:clamp(12px,3vw,32px);background:#e5eff5}</style>
+<style>html,body{margin:0;padding:0;background:transparent}</style>
 </head>
 <body>
 <div id="netra-chart-8d116eba-0db" class="netra-interactive-chart" data-netra-interactive-chart aria-label="More than 100 deaths in 14 of 16 years">
@@ -74,5 +74,40 @@
   root.addEventListener("pointerleave",function(event){if(event.pointerType!=="touch")clear()});
   document.addEventListener("pointerdown",function(event){if(!root.contains(event.target))clear()});
 })();</script>
+<style>
+html.dark-mode .netra-interactive-chart{color:#f2f3f4}
+html.dark-mode .netra-interactive-chart__canvas{background:#1c1f22!important}
+html.dark-mode .netra-interactive-chart svg rect[width="695"][height="500"]{fill:#1c1f22}
+html.dark-mode .netra-interactive-chart svg [fill="#171817"]{fill:#f2f3f4}
+html.dark-mode .netra-interactive-chart svg [fill="#687177"]{fill:#a2a7ad}
+html.dark-mode .netra-interactive-chart svg [stroke="#242624"]{stroke:#cfd2d5}
+html.dark-mode .netra-interactive-chart svg [stroke="#171817"]{stroke:#f2f3f4}
+html.dark-mode .netra-interactive-chart svg [stroke="#f6f5f0"]{stroke:#1c1f22}
+html.dark-mode .netra-interactive-chart svg [fill="#00344c"]{fill:#a9cbea}
+html.dark-mode .netra-interactive-chart svg [stroke="#00344c"]{stroke:#a9cbea}
+html.dark-mode .netra-interactive-chart svg [fill="#0a4a61"]{fill:#6ea8d8}
+html.dark-mode .netra-interactive-chart svg [stroke="#0a4a61"]{stroke:#6ea8d8}
+html.dark-mode .netra-interactive-chart svg [fill="#165e71"]{fill:#4f95bc}
+html.dark-mode .netra-interactive-chart svg [stroke="#165e71"]{stroke:#4f95bc}
+html.dark-mode .netra-interactive-chart svg [fill="#2e6f7a"]{fill:#5aa3a6}
+html.dark-mode .netra-interactive-chart svg [stroke="#2e6f7a"]{stroke:#5aa3a6}
+html.dark-mode .netra-interactive-chart svg [fill="#3d7780"]{fill:#7db3b5}
+html.dark-mode .netra-interactive-chart svg [stroke="#3d7780"]{stroke:#7db3b5}
+html.dark-mode .netra-interactive-chart svg [fill="#506f73"]{fill:#9fb8ba}
+html.dark-mode .netra-interactive-chart svg [stroke="#506f73"]{stroke:#9fb8ba}
+html.dark-mode .netra-interactive-chart svg [fill="#0a5f7a"]{fill:#6ea8d8}
+html.dark-mode .netra-interactive-chart svg [stroke="#0a5f7a"]{stroke:#6ea8d8}
+html.dark-mode .netra-interactive-chart svg image{filter:brightness(0) invert(.93)}
+html.dark-mode .netra-interactive-chart [data-netra-chart-hit][data-active="true"]{fill:rgba(110,168,216,.14)}
+html.dark-mode .netra-interactive-chart__tooltip{background:#2b2f33!important;color:#dfe1e3!important}
+html.dark-mode .netra-interactive-chart__tooltip strong{color:#cfe2f3!important}
+html.dark-mode .netra-interactive-chart__tooltip-value{color:#f2f3f4!important}
+html.dark-mode,html.dark-mode body{background:transparent}
+</style>
+<script>/* Theme from the story page: the page posts {netraTheme:"dark"|"light"}; ?theme=dark also works. */
+(function(){function set(t){document.documentElement.classList.toggle("dark-mode",t==="dark")}
+var q=new URLSearchParams(location.search).get("theme");if(q)set(q);
+window.addEventListener("message",function(e){var d=e.data;if(d&&typeof d==="object"&&d.netraTheme)set(d.netraTheme)});
+try{if(window.parent!==window)window.parent.postMessage({netraEmbedReady:true},"*")}catch(e){}})();</script>
 </body>
 </html>

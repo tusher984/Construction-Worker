@@ -453,3 +453,4 @@ html.dark-mode #cs-story figure.chart.map .mtip .k{color:#f2f3f4}
 html.dark-mode #cs-story figure.chart.map .c-logo.nl{filter:brightness(0) invert(.93)}
 html.dark-mode #cs-story .ctog label,html.dark-mode #cs-story .ctog label+label{background:#1c1f22;color:#cfd2d5;border-color:#3a3e42}
 html.dark-mode #cs-story #cv-ins:checked~.ctog label[for="cv-ins"],html.dark-mode #cs-story #cv-all:checked~.ctog label[for="cv-all"],html.dark-mode #cs-story #cv-yr:checked~.ctog label[for="cv-yr"]{background:#6ea8d8;border-color:#6ea8d8;color:#111315}
+#cs-story .cs-embed{display:block;width:100%;max-width:960px;margin:0 auto;border:0;aspect-ratio:695/500;background:transparent}
