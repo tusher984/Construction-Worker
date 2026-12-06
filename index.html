@@ -29,7 +29,7 @@ html{--ntr-head-height:48px}
 fetch('story.html').then(function(r){return r.text()}).then(function(html){
   var root=document.getElementById('story-root');
   root.innerHTML=html;
-  root.querySelectorAll('script').forEach(function(old){var s=document.createElement('script');s.textContent=old.textContent;old.replaceWith(s)});
+  root.querySelectorAll('script').forEach(function(old){var s=document.createElement('script');for(var i=0;i<old.attributes.length;i++){s.setAttribute(old.attributes[i].name,old.attributes[i].value)}s.textContent=old.textContent;old.replaceWith(s)});
 });
 </script>
 </body>
