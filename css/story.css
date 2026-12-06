@@ -382,7 +382,7 @@ html.dark-mode #cs-story .map{--m-c:#6ea8d8;--m-bg:#151719;--m-zero:#2b2f33}
 
 
 /* ---- Map: matched to the Netra chart-tool exports (fonts, colours, tooltip, logo) ---- */
-#cs-story figure.chart.map,html.dark-mode #cs-story figure.chart.map{--color-primary:#0a5f7a;--surface-sunken:#f6f5f0;--surface-page:#f6f5f0;--surface-placeholder:#e4e2dc;--text-faint:#a7a7a2;--text-muted:#687177;--text-strong:#171817;--text-default:#242624;--on-accent:#fff;--m-c:#1f4e78;--m-bg:#ffffff;--m-zero:#e3e5e8;background:#f6f5f0;padding:24px;font-family:"museo-sans","museo-fallback","Noto Sans Bengali",Arial,sans-serif}
+#cs-story figure.chart.map{--color-primary:#0a5f7a;--surface-sunken:#f6f5f0;--surface-page:#f6f5f0;--surface-placeholder:#e4e2dc;--text-faint:#a7a7a2;--text-muted:#687177;--text-strong:#171817;--text-default:#242624;--on-accent:#fff;--m-c:#1f4e78;--m-bg:#ffffff;--m-zero:#e3e5e8;background:#f6f5f0;padding:24px;font-family:"museo-sans","museo-fallback","Noto Sans Bengali",Arial,sans-serif}
 #cs-story figure.chart.map h3{font:700 30px/1.17 "museo-sans","museo-fallback",Arial,sans-serif;letter-spacing:-.025em;color:#171817;margin:0 0 8px}
 #cs-story figure.chart.map .c-deck{font:400 15.5px/1.36 "museo-sans","museo-fallback",Arial,sans-serif;color:#687177;margin:0 0 18px}
 #cs-story figure.chart.map .c-src,#cs-story figure.chart.map .mhint{font:400 10.5px/1.5 "IBM Plex Mono","Geist Mono Variable",ui-monospace,SFMono-Regular,Menlo,monospace;color:#687177}
@@ -406,3 +406,50 @@ html.dark-mode #cs-story .map{--m-c:#6ea8d8;--m-bg:#151719;--m-zero:#2b2f33}
 #cs-story .ctog label,#cs-story .ctog label+label{font:500 12.5px "museo-sans","museo-fallback",Arial,sans-serif;color:#242624;background:#f6f5f0;border:1px solid #d6d4cd;padding:5px 11px;min-height:30px}
 #cs-story #cv-ins:checked~.ctog label[for="cv-ins"],#cs-story #cv-all:checked~.ctog label[for="cv-all"],#cs-story #cv-yr:checked~.ctog label[for="cv-yr"]{background:#0a5f7a;border-color:#0a5f7a;color:#fff}
 #cs-story p.gap-top{margin-top:clamp(36px,5vw,56px)}
+
+/* ---- Dark mode for the Netra chart-tool exports and the map ---- */
+html.dark-mode #cs-story .netra-interactive-chart{color:#f2f3f4}
+html.dark-mode #cs-story .netra-interactive-chart__canvas{background:#1c1f22!important}
+html.dark-mode #cs-story .netra-interactive-chart svg rect[width="695"][height="500"]{fill:#1c1f22}
+html.dark-mode #cs-story .netra-interactive-chart svg [fill="#171817"]{fill:#f2f3f4}
+html.dark-mode #cs-story .netra-interactive-chart svg [fill="#687177"]{fill:#a2a7ad}
+html.dark-mode #cs-story .netra-interactive-chart svg [stroke="#242624"]{stroke:#cfd2d5}
+html.dark-mode #cs-story .netra-interactive-chart svg [stroke="#171817"]{stroke:#f2f3f4}
+html.dark-mode #cs-story .netra-interactive-chart svg [stroke="#f6f5f0"]{stroke:#1c1f22}
+html.dark-mode #cs-story .netra-interactive-chart svg [fill="#00344c"]{fill:#a9cbea}
+html.dark-mode #cs-story .netra-interactive-chart svg [stroke="#00344c"]{stroke:#a9cbea}
+html.dark-mode #cs-story .netra-interactive-chart svg [fill="#0a4a61"]{fill:#6ea8d8}
+html.dark-mode #cs-story .netra-interactive-chart svg [stroke="#0a4a61"]{stroke:#6ea8d8}
+html.dark-mode #cs-story .netra-interactive-chart svg [fill="#165e71"]{fill:#4f95bc}
+html.dark-mode #cs-story .netra-interactive-chart svg [stroke="#165e71"]{stroke:#4f95bc}
+html.dark-mode #cs-story .netra-interactive-chart svg [fill="#2e6f7a"]{fill:#5aa3a6}
+html.dark-mode #cs-story .netra-interactive-chart svg [stroke="#2e6f7a"]{stroke:#5aa3a6}
+html.dark-mode #cs-story .netra-interactive-chart svg [fill="#3d7780"]{fill:#7db3b5}
+html.dark-mode #cs-story .netra-interactive-chart svg [stroke="#3d7780"]{stroke:#7db3b5}
+html.dark-mode #cs-story .netra-interactive-chart svg [fill="#506f73"]{fill:#9fb8ba}
+html.dark-mode #cs-story .netra-interactive-chart svg [stroke="#506f73"]{stroke:#9fb8ba}
+html.dark-mode #cs-story .netra-interactive-chart svg [fill="#0a5f7a"]{fill:#6ea8d8}
+html.dark-mode #cs-story .netra-interactive-chart svg [stroke="#0a5f7a"]{stroke:#6ea8d8}
+html.dark-mode #cs-story .netra-interactive-chart svg image{filter:brightness(0) invert(.93)}
+html.dark-mode #cs-story .netra-interactive-chart [data-netra-chart-hit][data-active="true"]{fill:rgba(110,168,216,.14)}
+html.dark-mode #cs-story .netra-interactive-chart__tooltip{background:#2b2f33!important;color:#dfe1e3!important}
+html.dark-mode #cs-story .netra-interactive-chart__tooltip strong{color:#cfe2f3!important}
+html.dark-mode #cs-story .netra-interactive-chart__tooltip-value{color:#f2f3f4!important}
+html.dark-mode #cs-story figure.chart.map{--color-primary:#6ea8d8;--surface-sunken:#1c1f22;--surface-page:#1c1f22;--surface-placeholder:#33373b;--text-faint:#6c7278;--text-muted:#a2a7ad;--text-strong:#f2f3f4;--text-default:#cfd2d5;--on-accent:#111315;--m-c:#6ea8d8;--m-bg:#151719;--m-zero:#2b2f33;background:#1c1f22}
+html.dark-mode #cs-story figure.chart.map h3,html.dark-mode #cs-story figure.chart.map .mstat{color:#f2f3f4}
+html.dark-mode #cs-story figure.chart.map .c-deck,html.dark-mode #cs-story figure.chart.map .c-src,html.dark-mode #cs-story figure.chart.map .mhint,html.dark-mode #cs-story figure.chart.map .mlab{color:#a2a7ad}
+html.dark-mode #cs-story figure.chart.map .t{fill:#f2f3f4}
+html.dark-mode #cs-story figure.chart.map .t2{fill:#a2a7ad}
+html.dark-mode #cs-story figure.chart.map .il{fill:#f2f3f4;stroke:#1c1f22}
+html.dark-mode #cs-story figure.chart.map .u{stroke:#1c1f22}
+html.dark-mode #cs-story figure.chart.map .ibox-m{stroke:#cfd2d5}
+html.dark-mode #cs-story figure.chart.map .lead{stroke:#a2a7ad}
+html.dark-mode #cs-story figure.chart.map .mctl button{background:#1c1f22;color:#cfd2d5;border-color:#3a3e42}
+html.dark-mode #cs-story figure.chart.map .mctl button[aria-pressed="true"]{background:#6ea8d8;border-color:#6ea8d8;color:#111315}
+html.dark-mode #cs-story figure.chart.map .mtip{background:#2b2f33;color:#dfe1e3}
+html.dark-mode #cs-story figure.chart.map .mtip b{color:#cfe2f3}
+html.dark-mode #cs-story figure.chart.map .mtip .m{color:#dfe1e3}
+html.dark-mode #cs-story figure.chart.map .mtip .k{color:#f2f3f4}
+html.dark-mode #cs-story figure.chart.map .c-logo.nl{filter:brightness(0) invert(.93)}
+html.dark-mode #cs-story .ctog label,html.dark-mode #cs-story .ctog label+label{background:#1c1f22;color:#cfd2d5;border-color:#3a3e42}
+html.dark-mode #cs-story #cv-ins:checked~.ctog label[for="cv-ins"],html.dark-mode #cs-story #cv-all:checked~.ctog label[for="cv-all"],html.dark-mode #cs-story #cv-yr:checked~.ctog label[for="cv-yr"]{background:#6ea8d8;border-color:#6ea8d8;color:#111315}
