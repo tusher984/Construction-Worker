@@ -32,5 +32,6 @@ fetch('story.html').then(function(r){return r.text()}).then(function(html){
   root.querySelectorAll('script').forEach(function(old){var s=document.createElement('script');for(var i=0;i<old.attributes.length;i++){s.setAttribute(old.attributes[i].name,old.attributes[i].value)}s.textContent=old.textContent;old.replaceWith(s)});
 });
 </script>
+
 </body>
 </html>

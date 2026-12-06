@@ -6,8 +6,8 @@ var tip=document.createElement('div');tip.className='mtip';tip.hidden=true;f.app
 function esc(s){return String(s).replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
 function bin(n){return n===0?0:n===1?1:n<=3?2:n<=9?3:n<=29?4:5}
 function show(e){var u=+e.dataset.u,c=cur[u]||{d:0,l:[]},h='<b>'+esc(U[u][0])+'</b><span class="m" style="margin-top:0">'+esc(U[u][1])+' district</span>';
-h+='<span class="k">'+c.d+(c.d===1?' death':' deaths')+'</span>'+(c.l.length?' in '+c.l.length+(c.l.length===1?' incident':' incidents'):'');
-if(c.l.length){h+='<ul>';c.l.slice().reverse().slice(0,5).forEach(function(o){var n=o[5].slice();if(o[6])n.push(o[6]+' not named');h+='<li>'+esc(o[3])+' &middot; '+o[2]+' killed, '+esc(o[4].toLowerCase())+(n.length?'<br><i>'+esc(n.join(', '))+'</i>':'')+'</li>'});if(c.l.length>5)h+='<li><i>and '+(c.l.length-5)+' more (see View data)</i></li>';h+='</ul>'}
+h+='<span class="k">'+c.d+(c.d===1?' death':' deaths')+'</span>';
+
 tip.innerHTML=h;tip.hidden=false;var wr=f.getBoundingClientRect(),r=e.getBoundingClientRect(),x=r.left+r.width/2-wr.left,yy=r.top-wr.top,tw=tip.offsetWidth,th=tip.offsetHeight;
 var L=Math.max(8,Math.min(x-tw/2,wr.width-tw-8)),T=yy-th-8;if(T<0)T=r.bottom-wr.top+8;tip.style.left=L+'px';tip.style.top=T+'px'}
 function clear(){if(pin){f.querySelectorAll('path.u.sel').forEach(function(x){x.classList.remove('sel')});pin=null}tip.hidden=true}

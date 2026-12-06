@@ -311,6 +311,8 @@
 #cs-story #cv-all:focus-visible~.ctog label[for="cv-all"],#cs-story #cv-yr:focus-visible~.ctog label[for="cv-yr"]{outline:2px solid var(--color-primary);outline-offset:2px}
 #cs-story .cview{display:none}
 #cs-story #cv-all:checked~.cv-all,#cs-story #cv-yr:checked~.cv-yr{display:block}
+#cs-story #cv-ins:checked~.cv-ins{display:block}#cs-story #cv-ins:checked~.ctog label[for="cv-ins"]{background:var(--color-primary);border-color:var(--color-primary);color:var(--on-accent)}#cs-story #cv-ins:focus-visible~.ctog label[for="cv-ins"]{outline:2px solid var(--color-primary);outline-offset:2px}
+#cs-story .ctog{flex-wrap:wrap;row-gap:6px}
 #cs-story .vd-h{font:700 14px var(--font-heading);color:var(--text-strong);margin:14px 0 6px}
 #cs-story .vd .dl{display:inline-block;margin-top:8px;font:600 13.5px var(--font-heading);color:var(--color-primary)}
 
@@ -378,3 +380,29 @@ html.dark-mode #cs-story .map{--m-c:#6ea8d8;--m-bg:#151719;--m-zero:#2b2f33}
 .gh-content>#cs-story .col.lede,#cs-story .col.lede{padding-top:clamp(48px,7vw,88px)}
 
 
+
+/* ---- Map: matched to the Netra chart-tool exports (fonts, colours, tooltip, logo) ---- */
+#cs-story figure.chart.map,html.dark-mode #cs-story figure.chart.map{--color-primary:#0a5f7a;--surface-sunken:#f6f5f0;--surface-page:#f6f5f0;--surface-placeholder:#e4e2dc;--text-faint:#a7a7a2;--text-muted:#687177;--text-strong:#171817;--text-default:#242624;--on-accent:#fff;--m-c:#1f4e78;--m-bg:#ffffff;--m-zero:#e3e5e8;background:#f6f5f0;padding:24px;font-family:"museo-sans","museo-fallback","Noto Sans Bengali",Arial,sans-serif}
+#cs-story figure.chart.map h3{font:700 30px/1.17 "museo-sans","museo-fallback",Arial,sans-serif;letter-spacing:-.025em;color:#171817;margin:0 0 8px}
+#cs-story figure.chart.map .c-deck{font:400 15.5px/1.36 "museo-sans","museo-fallback",Arial,sans-serif;color:#687177;margin:0 0 18px}
+#cs-story figure.chart.map .c-src,#cs-story figure.chart.map .mhint{font:400 10.5px/1.5 "IBM Plex Mono","Geist Mono Variable",ui-monospace,SFMono-Regular,Menlo,monospace;color:#687177}
+#cs-story figure.chart.map .mhint{margin:10px 0 0}
+#cs-story figure.chart.map .t{font:600 12.5px "museo-sans","museo-fallback",Arial,sans-serif;fill:#171817}
+#cs-story figure.chart.map .t2{font:400 10px "IBM Plex Mono","Geist Mono Variable",ui-monospace,monospace;fill:#687177}
+#cs-story figure.chart.map .il{font:600 11px "museo-sans","museo-fallback",Arial,sans-serif;fill:#171817;stroke:#f6f5f0}
+#cs-story figure.chart.map .mlab{font:500 12.5px "museo-sans","museo-fallback",Arial,sans-serif;color:#687177}
+#cs-story figure.chart.map .mctl button{font:500 12.5px "museo-sans","museo-fallback",Arial,sans-serif;color:#242624;background:#f6f5f0;border:1px solid #d6d4cd;min-height:30px;padding:4px 10px}
+#cs-story figure.chart.map .mctl button[aria-pressed="true"]{background:#0a5f7a;border-color:#0a5f7a;color:#fff}
+#cs-story figure.chart.map .mstat{font:600 13px "museo-sans","museo-fallback",Arial,sans-serif;color:#171817}
+#cs-story figure.chart.map .mtip{background:#f1f3f2;color:#263c45;border:0;box-shadow:none;padding:12px 13px;width:min(220px,80vw);font:500 13px/1.35 "museo-sans",Arial,sans-serif}
+#cs-story figure.chart.map .mtip b{display:block;margin-bottom:7px;color:#00243e;font:600 15px/1.25 "utopia-std-caption","utopia-std",Georgia,serif}
+#cs-story figure.chart.map .mtip .m{color:#263c45;margin:0 0 5px}
+#cs-story figure.chart.map .mtip .k{color:#15171a;font-weight:700;font-variant-numeric:tabular-nums}
+#cs-story figure.chart.map .map .u,#cs-story figure.chart.map .u{stroke:#f6f5f0}
+#cs-story figure.chart.map .ibox-m{stroke:#242624}
+#cs-story figure.chart.map .lead{stroke:#687177}
+#cs-story figure.chart.map .c-logo.nl{height:15px;width:92px;display:block}
+#cs-story .ctog{gap:4px;margin:0 0 10px}
+#cs-story .ctog label,#cs-story .ctog label+label{font:500 12.5px "museo-sans","museo-fallback",Arial,sans-serif;color:#242624;background:#f6f5f0;border:1px solid #d6d4cd;padding:5px 11px;min-height:30px}
+#cs-story #cv-ins:checked~.ctog label[for="cv-ins"],#cs-story #cv-all:checked~.ctog label[for="cv-all"],#cs-story #cv-yr:checked~.ctog label[for="cv-yr"]{background:#0a5f7a;border-color:#0a5f7a;color:#fff}
+#cs-story p.gap-top{margin-top:clamp(36px,5vw,56px)}
