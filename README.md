@@ -2,6 +2,12 @@
 
 Construction workers killed and injured on the job in Bangladesh and abroad, and the rules meant to protect them. Reporting: Al Amin Tusher, Netra News. Photos: Ismail Emon and Al Amin Tusher.
 
+## Viewing the story
+
+Open `open-local.html` directly from the downloaded folder. On a web server, use `index.html` or `preview.html`. Both load `story-inline.html`, which includes all four charts without iframes. For Ghost, paste `story-inline.html` into one HTML card and update asset paths as described in its header.
+
+The inline files are snapshots. Keep them in sync when editing the article or chart exports. The original iframe version remains available as `story.html`.
+
 ## Files
 
 - `story.html`: the story page that goes on netra.news. Paste it between the site header and footer (on Ghost, into one HTML card). Instructions are at the top of the file.
@@ -9,7 +15,7 @@ Construction workers killed and injured on the job in Bangladesh and abroad, and
 - `js/embeds.js`: passes the site's dark mode to the linked chart pages.
 - `js/map.js`: the upazila map's filters and tooltips, with the incident data.
 - `charts/`: each chart as its own page, to view or embed on its own: `insab-deaths-by-year.html`, `causes-of-death.html` (all five years), `causes-of-death-by-year.html`, `brac-returnee-problems.html`, `map-incidents.html`.
-- `index.html` and `preview.html`: the live preview. They load `story.html`, so the preview always shows the current version. Not for netra.news.
+- `index.html` and `preview.html`: the live preview. They use `preview-story.js` to load `story-inline.html`, so the preview always shows the current version. Not for netra.news.
 - `preview-tokens.css`, `preview-theme.js`: stand-ins for Netra's design tokens and dark-mode switch, used only by the preview.
 - `img/`: the lead photo (`loose-net-hero.jpg`) and two photos in the text (`steel-beams.jpg`, `slab-edge.jpg`). Upload the folder and replace `img/` in story.html with its URL. Do the same for `css/` and `js/`.
 - `img/netra-logo.png` (navy) and `img/netra-logo-dark.png` (white, for dark mode): the Netra News logo at the bottom right of each chart.

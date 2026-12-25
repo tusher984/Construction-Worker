@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Falling without a net</title>
 <meta name="description" content="At least 628 construction workers were killed on the job in Bangladesh between 2021 and 2025">
-<!-- PREVIEW ONLY: stand-ins for Netra's tokens and dark-mode switch, so story.html renders outside netra.news. -->
+<!-- PREVIEW ONLY: stand-ins for Netra's tokens and dark-mode switch, so story-inline.html renders outside netra.news. -->
 <link rel="stylesheet" href="preview-tokens.css">
 <script src="preview-theme.js"></script>
 <style>
@@ -20,18 +20,11 @@ html{--ntr-head-height:48px}
 </head>
 <body>
 <div class="site-bar head">Netra News site header stays here</div>
-<!-- STORY START: story.html is loaded here, exactly as it will sit between the header and footer on netra.news -->
+<!-- STORY START: story-inline.html is loaded here, exactly as it will sit between the header and footer on netra.news -->
 <div class="gh-content" id="story-root"></div>
 <!-- STORY END -->
 <div class="site-bar foot">Netra News site footer stays here</div>
-<script>
-// Loads story.html (the file that goes on netra.news) so this preview always shows the current version.
-fetch('story.html').then(function(r){return r.text()}).then(function(html){
-  var root=document.getElementById('story-root');
-  root.innerHTML=html;
-  root.querySelectorAll('script').forEach(function(old){var s=document.createElement('script');for(var i=0;i<old.attributes.length;i++){s.setAttribute(old.attributes[i].name,old.attributes[i].value)}s.textContent=old.textContent;old.replaceWith(s)});
-});
-</script>
+<script src="preview-story.js"></script>
 
 </body>
 </html>
